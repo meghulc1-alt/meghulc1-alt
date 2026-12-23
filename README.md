@@ -1,3 +1,5 @@
+<img src="photo.png" alt="Portrait of Meghul Lakshmanan Chandran" width="140">
+
 # Meghul Lakshmanan Chandran
 
 **Operations and supply chain leader. Entrepreneur in Residence at Goodheart Wellness.**
