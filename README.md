@@ -1,6 +1,6 @@
 # Meghul Lakshmanan Chandran
 
-**Operations and supply chain leader. Entrepreneur in Residence at an early-stage healthcare startup.**
+**Operations and supply chain leader. Entrepreneur in Residence at Goodheart Wellness.**
 
 I fix cost, quality and delivery problems, then build the system that keeps them fixed. 6+ years across India, East Africa and global markets.
 
@@ -8,7 +8,7 @@ I fix cost, quality and delivery problems, then build the system that keeps them
 
 ## Now
 
-Building an early-stage healthcare and nutritional supplements startup, from zero: go-to-market, sourcing, compliance, fulfilment and launch. I was chosen for it by the founders of a top ed-tech company and an AI-led health platform.
+Building Goodheart Wellness, an early-stage healthcare and nutritional supplements startup, from zero: go-to-market, sourcing, compliance, fulfilment and launch. I was chosen for it by the founders of a top ed-tech company and an AI-led health platform.
 
 I also work directly with the founders on investor presentations, preparing the data and business inputs they show investors.
 
